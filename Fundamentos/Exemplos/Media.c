@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main() {
+ // Declaração de variáveis
+ // Entrada
+ int nota1 = 8;
+ int nota2 = 7;
+
+ //Processamento
+ int media = (nota1 + nota2) / 2;
+
+ // Saída
+ printf("A média é %d", media);
+ 
+ return 0;
+}
